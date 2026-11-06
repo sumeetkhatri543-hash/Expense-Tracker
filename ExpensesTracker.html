@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Expenses Tracker</title>
+    <link rel="stylesheet" href="ExpensesTracker.css" />
+  </head>
+  <body>
+
+    <!-- header section -->
+    <header>
+      <h1>Daily Expense Tracker</h1>
+      <p>
+        Daily Expense Tracker is a web application that enables to track your
+        daily expenses by including items and expenses.Then, It shows total
+        expenses also.
+      </p>
+    </header>
+
+    <!-- Total spent section-->
+    <section>
+        <h3>Total Spent</h3>
+        <p id="totalAmount">Rs. 0.00</p>
+    </section>
+
+<!-- Expenses form-->
+
+<form  id="expenseForm">
+
+<label for="Expenses">Expense name: </label>
+ <input type="text" name="Exp" id="Expenses">
+
+ <label for="Amount">Amount (Rs.): </label>
+ <input type="number" name="amt" id="Amount">
+
+ <label for="Categories">Category: </label>
+ <select name="category" id="Categories">
+    <option value="Food">Food</option>
+    <option value="Transport">Transport</option>
+    <option value="Education">Education</option>
+    <option value="Other">Other</option>
+</select>
+
+<button id="add">Add Expense</button>
+
+</form>
+
+<section>
+    <h2>Your Expenses</h2>
+    <ul id="expenseList"></ul>
+</section>
+
+    <script src="ExpensesTracker.js"></script>
+  </body>
+</html>
